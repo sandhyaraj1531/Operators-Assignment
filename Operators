@@ -1,0 +1,39 @@
+Find a number is Odd or Even using Ternary and Arithmetic Operators
+public class Operator {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		Scanner scan= new Scanner(System.in);
+		System.out.println("Enter a number:   ");
+		int number=scan.nextInt();
+		String evenodd = (number % 2 == 0)?"even" : "odd";
+		System.out.println(number + "is" + evenodd);
+        scan.close();
+		
+		
+	}
+
+}
+Write program using Logical Operators.
+Logic Operators are..,
+&& (Logical AND)
+|| (Logical OR)
+! (Logical NOT)
+
+package operator;
+
+import java.util.Scanner;
+
+public class Logic {
+	
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		boolean a = true;
+		boolean b = false;
+		System.out.println("a && b = " + (a&&b));
+		System.out.println("a || b = " + (a||b));
+    System.out.println("!(a && b ) = " + !(a&&b));
+}
+	
+}
